@@ -59,15 +59,17 @@ This contribution is released under the [CC0-1.0 Universal (Public Domain)](http
 ## Directory Structure
 
 ```text
-.
-├── README.md               # Project documentation (this file)
-├── environment.yml         # Conda environment configuration
-├── main.ipynb              # Primary analysis notebook
+contributions/your_project_folder/
+├── README.md               # Main project documentation, metadata & citations
+├── CITATION.cff        # Machine-readable citation metadata
+├── LICENSE             # Standalone license file (CC0 Public Domain)
+├── environment.yml     # Conda environment definition & dependencies
+├── code/
+│   ├── README.md       # Script execution steps & parameter breakdown
+│   └── main.py         # Primary analysis script (or main.ipynb)
 ├── data/
-│   ├── README.md           # Data documentation & external storage links
-│   └── sample_data.csv     # Lightweight sample dataset (<10 MB)
-├── models/
-│   ├── README.md           # Model architecture & weight specifications
-│   └── sample_model.onnx   # Demo model or lightweight weights file
-└── tests/
-    └── test_run.py         # Automated verification script
+│   ├── README.md       # Data guidelines & external storage DOI links
+│   └── sample_data.csv # Lightweight demo dataset (<50 MB)
+└── models/
+    ├── README.md       # Model architecture, metrics & tensor specs
+    └── sample_model.onnx # Lightweight model weights file (<50 MB)
