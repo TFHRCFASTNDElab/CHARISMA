@@ -6,6 +6,8 @@ Please visit our user guide for a detailed explanation:
 
 [**CHARISMA User Guide**](https://tfhrcfastndelab.github.io/CHARISMA/)
 
+---
+
 ## How to Contribute
 
 We welcome contributions of NDE data analysis algorithms, machine learning models, and datasets from external researchers, universities, and industry partners. To ensure ease of access and code reproducibility, all projects are hosted in isolated directories within our library.
@@ -24,7 +26,7 @@ If you prefer to avoid Git or GitHub workflows, you can submit your project dire
    * Environment requirements (`environment.yml`)
    * Code & scripts (`code/main.py` or `code/main.ipynb`)
    * Sample data and model files (`data/`, `models/`)
-3. **Zip and Send:** Compress your completed project folder into a `.zip` file and email it to **[lab-email@dot.gov]** with the subject line `[CHARISMA Submission] Project Name`.
+3. **Zip and Send:** Compress your completed project folder into a `.zip` file and email it to **[hoda.azari@dot.gov]** with the subject line `[CHARISMA Submission] Project Name`.
 4. **Lab Verification & Publishing:** The lab team will test your code, verify dependencies, and publish the project to the repository on your behalf while giving you full author attribution.
 
 ---
