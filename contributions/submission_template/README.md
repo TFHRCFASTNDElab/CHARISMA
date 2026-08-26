@@ -47,7 +47,7 @@ Machine-readable citation metadata is provided in [CITATION.cff](CITATION.cff).
 ---
 
 ## License
-This contribution is released under the [CC0-1.0 Universal (Public Domain)](https://creativecommons.org/publicdomain/zero/1.0/) license, in alignment with FHWA FAST NDE Lab open-source standards.
+This contribution is released under the [CC0-1.0 Universal (Public Domain)](https://creativecommons.org/publicdomain/zero/1.0/) license.
 
 ---
 
