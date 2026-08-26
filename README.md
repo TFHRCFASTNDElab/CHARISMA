@@ -20,7 +20,7 @@ Choose whichever contribution method fits your comfort level with GitHub:
 
 If you prefer to avoid Git or GitHub workflows, you can submit your project directly via email:
 
-1. **Download Starter Template:** Download the `templates/submission_boilerplate/` directory from this repository.
+1. **Download Starter Template:** Download the `contributions/submission_template/` directory from this repository.
 2. **Populate Your Files:** Fill out the template files with your project details:
    * Main documentation (`README.md`, `CITATION.cff`, `LICENSE`)
    * Environment requirements (`environment.yml`)
