@@ -1,0 +1,37 @@
+name: nde-analysis-env
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  # Base Python Environment
+  - python=3.10
+
+  # Scientific Computing & Data Analysis
+  - numpy>=1.22
+  - scipy>=1.8
+  - pandas>=2.0
+  - h5py>=3.6
+
+  # Visualization & Computer Vision
+  - matplotlib>=3.5
+  - seaborn>=0.12
+  - opencv>=4.6
+
+  # Machine Learning & Model Inference
+  - scikit-learn>=1.2
+  - onnxruntime>=1.15
+  # - pytorch>=2.0      # Uncomment if deep learning models require PyTorch
+  # - torchvision       # Uncomment if image models are used
+  # - tensorflow>=2.10  # Uncomment if TensorFlow models are used
+
+  # Interactive Notebooks & Environment Support
+  - jupyterlab>=4.0
+  - ipykernel
+
+  # Automated Testing & Verification
+  - pytest
+  - nbconvert
+
+  # Additional packages installed via pip
+  - pip:
+    # - gprMax           # Example NDE simulation library
