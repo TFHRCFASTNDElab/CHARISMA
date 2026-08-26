@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software, code, or data in your work, please cite it using the metadata below."
+authors:
+  - family-names: "[Author Last Name]"
+    given-names: "[Author First Name/Initials]"
+    affiliation: "[Organization / University / Agency]"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+  - family-names: "[Co-Author Last Name]"
+    given-names: "[Co-Author First Name/Initials]"
+    affiliation: "[Organization / University / Agency]"
+title: "[Project / Tool Title]"
+version: "1.0.0"
+date-released: 2026-01-01
+url: "https://github.com/TFHRCFASTNDElab"
+# doi: "10.5281/zenodo.123456"
+
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "[Author Last Name]"
+      given-names: "[First Initial.]"
+    - family-names: "[Co-Author Last Name]"
+      given-names: "[First Initial.]"
+  title: "[Journal Article or Report Title]"
+  journal: "[Journal or Publication Name]"
+  volume: 1
+  issue: 1
+  pages: "100000"
+  year: 2026
+  doi: "10.1016/j.example.2026.100000"
