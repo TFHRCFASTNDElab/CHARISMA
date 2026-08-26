@@ -1,73 +1,50 @@
-# [Project Title: e.g., GPR Bridge Deck Condition Assessment]
+# Data Subfolder Guidelines & Metadata
 
-**Author(s):** [Contributor Name(s)]  
-**Affiliation:** [Organization / University / Agency]  
-**Contact:** [Email Address]  
-**Date:** [YYYY-MM-DD]  
+This directory contains sample dataset(s), data specifications, and external retrieval links for this NDE evaluation project.
 
 ---
 
-## Citation
+## Data Storage Rules
 
-If this work (code, data, or model) contributes to a publication, technical report, or engineering study, please cite:
+To keep the repository fast and lightweight, strictly follow these file size guidelines:
 
-> [Author(s) Last Name, First Initial.] ([YYYY]). "[Article or Report Title]."
-> *[Journal or Publication Name]*, [Volume]([Issue]), [Page/Article Number].
-> https://doi.org/[DOI-link]
-
-Machine-readable citation metadata is provided in [CITATION.cff](CITATION.cff).
-
-## Overview
-
-### Background
-[Provide the background context regarding the infrastructure asset, material type, or inspection challenges, e.g., delamination detection in reinforced concrete bridge decks.]
-
-### NDE Technologies Used
-[Specify the NDE technology or multimodal sensor techniques involved, e.g., Ground Penetrating Radar (GPR), Ultrasonic Surface Waves (USW), Impact Echo (IE), or Infrared Thermography (IRT).]
-
-### Problem Statement
-[Describe the specific technical problem, data processing bottleneck, signal-to-noise challenge, or data fusion issue being investigated.]
-
-### Proposed Solution & Contribution
-[Explain how this specific algorithm, code, dataset, or model resolves the problem, improves evaluation accuracy, or streamlines analysis for the NDE community.]
+* **Sample Data (< 50 MB):** Place a lightweight, representative sample dataset directly in this folder (e.g., `sample_data.csv` or `sample_scan.h5`). This allows end users and automated CI/CD pipelines to run demo code immediately.
+* **Large Datasets (> 50 MB):** Do **NOT** commit large raw NDE files to Git. Host them on external public or institutional repositories (e.g., Zenodo, Figshare, OSF, or agency cloud storage) and provide the access metadata below.
 
 ---
 
-## Metadata Summary
+## External Dataset Information (For Datasets > 50 MB)
 
-| Parameter | Details |
+* **Dataset Title:** [e.g., 3D Ground Penetrating Radar Survey of Concrete Bridge Deck]
+* **External DOI / URL:** [e.g., https://doi.org/10.5281/zenodo.XXXXX or Cloud Storage Link]
+* **Repository Platform:** [e.g., Zenodo / Figshare / AWS S3 / NTL ROSA P / Box]
+* **Total File Size:** [e.g., 4.2 GB]
+* **Raw File Format(s):** [e.g., `.h5`, `.vol`, `.diconde`, `.csv`, `.mat`]
+
+### Manual Download Instructions
+1. Download the full dataset from the DOI/URL link provided above.
+2. Unzip or extract the downloaded files directly into this `data/` folder.
+3. Confirm that the extracted file names match those expected by `code/main.py`.
+
+---
+
+## Included Sample Data Specifications
+
+Document the parameters of the sample dataset provided directly inside this directory:
+
+| Parameter | Description / Value |
 | :--- | :--- |
-| **NDE Method(s)** | [e.g., GPR / Ultrasonic Testing / Impact Echo / Multi-Sensor Fusion] |
-| **Target Asset / Material** | [e.g., Reinforced Concrete Deck / Steel Girder / Asphalt Pavement] |
-| **Primary Data Format** | [e.g., `.csv`, `.h5`, `.vol`, `.diconde`] |
-| **Environment / Runtime** | `Python 3.10+` |
-| **Key Dependencies** | [e.g., PyTorch, OpenCV, SciPy, NumPy, Matplotlib] |
-| **External Dataset DOI** | [Link to full raw dataset on Zenodo/OSF/DOT Cloud if >50 MB, or "Included in `data/`"] |
+| **Sample File Name** | `sample_data.csv` (or `.h5` / `.mat`) |
+| **File Size** | [e.g., 4.5 MB] |
+| **Data Matrix Dimensions** | [e.g., 1000 rows × 12 columns or (X, Y, Z) grid size] |
+| **Spatial / Time Resolution** | [e.g., 0.05 m scan spacing / 0.1 ns sampling rate] |
+| **Physical Units** | [e.g., Position (m), Depth (mm), Signal Amplitude (mV)] |
 
 ---
 
-## License
-This contribution is released under the [CC0-1.0 Universal (Public Domain)](https://creativecommons.org/publicdomain/zero/1.0/) license, in alignment with FHWA FAST NDE Lab open-source standards.
+## Optional Automated Data Download
 
----
+If an automated fetch script is included in your `code/` directory, users can download the full dataset automatically via command line:
 
-## Acknowledgements
-[Optional: Acknowledge funding programs, agency grants (e.g., FHWA, State DOTs), university lab partners, or research sponsors who supported this work.]
-
----
-
-## Directory Structure
-
-```text
-.
-├── README.md               # Project documentation (this file)
-├── environment.yml         # Conda environment configuration
-├── main.ipynb              # Primary analysis notebook
-├── data/
-│   ├── README.md           # Data documentation & external storage links
-│   └── sample_data.csv     # Lightweight sample dataset (<10 MB)
-├── models/
-│   ├── README.md           # Model architecture & weight specifications
-│   └── sample_model.onnx   # Demo model or lightweight weights file
-└── tests/
-    └── test_run.py         # Automated verification script
+```bash
+python code/download_data.py
